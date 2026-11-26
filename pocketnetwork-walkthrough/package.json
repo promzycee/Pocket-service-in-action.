@@ -1,0 +1,35 @@
+{
+  "name": "pocket-address-standardization-walkthrough",
+  "version": "1.0.0",
+  "description": "Practical walkthrough and example code for the Pocket Network Agentic Portal Address Standardization service",
+  "author": "Pocket Network Community",
+  "license": "MIT",
+  "keywords": [
+    "pocket-network",
+    "agentic-portal",
+    "x402",
+    "payment",
+    "address-standardization",
+    "usdc",
+    "blockchain",
+    "agent"
+  ],
+  "scripts": {
+    "example": "ts-node example-usage.ts",
+    "build": "tsc",
+    "dev": "ts-node --watch example-usage.ts"
+  },
+  "dependencies": {
+    "@x402/evm": "^2.0.0",
+    "@x402/fetch": "^2.0.0",
+    "ethers": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
